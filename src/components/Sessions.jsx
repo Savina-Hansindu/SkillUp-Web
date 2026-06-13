@@ -33,6 +33,7 @@ const Sessions = ({ setShowCreateModal }) => {
       date: "JUNE 18 - JUNE 24",
       title: "CV WORKSHOP",
       desc: "Build a standout CV with guidance from industry experts in our SkillUp CV Writing Session. Learn the key techniques to make a strong first impression on recruiters.",
+      longDesc:"A well-crafted CV is your first step toward securing internships, jobs, and career opportunities. Join our SkillUp CV Writing Session to learn how to create a professional CV that effectively showcases your skills, experiences, and achievements. Participants will gain practical insights into CV structure, formatting, and industry best practices. The session will also cover common mistakes to avoid and tips for tailoring your CV to different opportunities. Whether you're a student or a recent graduate, this session will help you build a CV that leaves a lasting impression on recruiters.",
       img: CVImg,
       venue: "Online via Zoom",
       speaker: {
@@ -165,7 +166,7 @@ const Sessions = ({ setShowCreateModal }) => {
                       className="btn-register-action"
                       onClick={() => {
                         closeDetails();
-                        setShowCreateModal(true);
+                        setShowCreateModal(false);
                       }}
                     >
                       Register Now <ArrowRight size={18} />
