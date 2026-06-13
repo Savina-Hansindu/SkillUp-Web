@@ -14,7 +14,8 @@ const CTA = ({ setShowCreateModal }) => {
 
       if (distance < 0) {
         clearInterval(interval);
-        setTimeLeft('REGISTRATION CLOSED');
+        // setTimeLeft('REGISTRATION NOT AVAILABLE');
+        setTimeLeft('REGISTRATION NOT AVAILABLE');
         return;
       }
 
@@ -38,7 +39,7 @@ const CTA = ({ setShowCreateModal }) => {
             Registration for the Freelancing session is now open. Secure your spot and unlock your limitless potential.
           </p>
           <div className="cta-btns">
-            <button className="btn-white" onClick={() => setShowCreateModal(true)}>
+            <button className="btn-white" onClick={() => setShowCreateModal(false)}>
               Register Now ↗
             </button>
             {/* <button className="btn-ghost" onClick={() => window.open(driveUrl, '_blank')}>
@@ -48,7 +49,8 @@ const CTA = ({ setShowCreateModal }) => {
               Download E certificates 📥
             </button>
           </div>
-          <span className="early-bird">EARLY BIRD REGISTRATION ENDS IN {timeLeft}</span>
+          {/* <span className="early-bird">EARLY BIRD REGISTRATION ENDS IN: {timeLeft}</span> */}
+          <span className="early-bird">{timeLeft}</span>
         </div>
       </div>
     </section>
