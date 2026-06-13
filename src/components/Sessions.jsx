@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { X, Calendar, MapPin, ArrowRight } from 'lucide-react';
 import hero from '../assets/hero.png'
 import FreeLanceImg from '../assets/Freelancing-session.jpeg'
+import CVImg from '../assets/CV-session.png';
 import './Sessions.css';
 
 const Sessions = ({ setShowCreateModal }) => {
@@ -10,9 +11,9 @@ const Sessions = ({ setShowCreateModal }) => {
   const sessions = [
     {
       id: 3,
-      status: "ENROLLING",
-      date: "MAY 07, 2026",
-      time: "1.00 PM onwards",
+      status: "POSTPONED",
+      date: "Will be announced",
+      time: "Will be announced",
       title: "Building a Professional Presence with Freelancing",
       desc: "Level up your career with SkillUp’s Freelancing session. Learn how to navigate the global market and build a sustainable income.",
       longDesc: "This session is designed for students and professionals looking to break into the world of freelancing. We will cover platform selection, profile optimization, client acquisition, and financial management for freelancers. Whether you are a designer, developer, or writer, this session will provide you with the tools to succeed.",
@@ -25,23 +26,22 @@ const Sessions = ({ setShowCreateModal }) => {
         bio: "A pioneer in the Sri Lankan freelancing community with over a decade of experience in digital marketing and global service delivery."
       },
       avatars: ["👨‍💻", "🚀", "💰"]
-    }
-   /* {
-      id: 1,
-      status: "WAITLIST",
-      date: "OCT 15 - NOV 20",
-      title: "Modern UI/UX Systems",
-      desc: "Master Figma, design tokens, and accessibility standards in this immersive 6-week studio session.",
-      longDesc: "Dive deep into the world of user interface and experience design. From typography and color theory to advanced prototyping and handoff, this session covers the entire design lifecycle.",
-      img: "https://images.unsplash.com/photo-1586717791821-3f44a563eb4c?auto=format&fit=crop&w=800&q=80",
-      venue: "Online via Zoom",
-      speaker: {
-        name: "Jane Doe",
-        designation: "Lead UI/UX Designer",
-      },
-      avatars: ["👨‍💻", "👩‍🎨", "🧑‍🚀"]
     },
     {
+      id: 1,
+      status: "WAITLIST",
+      date: "JUNE 18 - JUNE 24",
+      title: "CV WORKSHOP",
+      desc: "Build a standout CV with guidance from industry experts in our SkillUp CV Writing Session. Learn the key techniques to make a strong first impression on recruiters.",
+      img: CVImg,
+      venue: "Online via Zoom",
+      speaker: {
+        name: "Will be announced",
+        designation: "Will be announced",
+      },
+      avatars: ["👨‍💻", "👩‍🎨", "🧑‍🚀"]
+    }
+    /*{
       id: 2,
       status: "WAITLIST",
       date: "NOV 05 - DEC 15",
